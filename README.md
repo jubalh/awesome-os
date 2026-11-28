@@ -91,6 +91,7 @@ The goal is to collect all kinds of different open source OSs so people can stud
 * [TempleOS](https://github.com/minexew/TempleOS) - Religious OS :-)
 * [Theseus](https://github.com/theseus-os/Theseus) - A modern experimental OS written from scratch in Rust to explore novel OS structure and state management techniques.
 * [Thor](https://github.com/wichtounet/thor-os) - 64bit operating system mostly written in C++
+* [Tchux](https://github.com/francisc00arauj0/Tchux) - A 64 bits open-source operating system made from scratch (AI is strictly prohibited in everything)
 * [ToaruOS](https://github.com/klange/toaruos) - Hobby operating system from scratch
 * [Týndur](http://www.tyndur.org/) - Hobby operating system build by the Lowlevel community. Written in C and Pascal
 * [Ultron OS](https://github.com/aswinmohanme/ultronOS) - x86 Operating System written in C++, High School Project

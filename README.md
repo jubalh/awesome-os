@@ -33,10 +33,8 @@ The goal is to collect all kinds of different open source OSs so people can stud
 * [Fomos](https://github.com/Ruddle/Fomos) - Experimental OS, built with Rust.
 * [FreeRTOS](https://www.freertos.org/), [GitHub](https://github.com/FreeRTOS/FreeRTOS) - IoT operating system for microcontrollers, by Amazon.
 * [Genode](https://genode.org/) - A FOSS operating system framework consisting of a microkernel abstraction layer and a collection of userspace components
-* [Gloire](https://github.com/streaksu/Gloire) - An OS built with the [Ironclad](https://www.nongnu.org/ironclad/) kernel (a partially formally verified kernel with a small footprint for general-purpose and embedded OSes, written in SPARK and Ada) and GNU tools.
 * [GreenteaOS](https://greenteaos.github.io/), [Github](https://github.com/GreenteaOS/Greentea) - A free OS designed to be compatible with Windows executables 
 * [HalideOS](https://gdsc-kiit.github.io/project-halide/) - experimental operating system written entirely from scratch.
-* [HarveyOS](https://harvey-os.org/) - A distributed operating system
 * [HelenOS](https://github.com/HelenOS/helenos) - multikernel multiserver OS
 * [Hermit](https://hermit-os.org/) - A Rust-based, lightweight unikernel
 * [House](https://programatica.cs.pdx.edu//House/) - Haskell User's Operating System and Environment.

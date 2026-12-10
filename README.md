@@ -43,6 +43,7 @@ The goal is to collect all kinds of different open source OSs so people can stud
 * [Interim](https://github.com/mntmn/interim) - Minimalist OS with concepts from Lisp machines and Plan9
 * [JSD-OS](https://github.com/pgrAm/JSD-OS) - A small operating system for 32 bit x86.
 * [Jehanne](http://jehanne.io/), [GitHub](https://github.com/JehanneOS/jehanne/) - OS inspired by Plan9, 9front and Harvey OS
+* [justOS](https://justos.dev), [GitHub](https://github.com/justapps-it/justOS) - x86-64 desktop OS written from scratch in Rust, no crates; runs Linux (Wayland) and Windows (Wine) programs.
 * [KiddieOS](https://github.com/FrancisBFTC/KiddieOS_Development) - UNIX-like 64-bit operating system written in Assembly, C++.
 * [KnightOS](https://github.com/KnightOS/KnightOS) - for z80 calculators
 * [KolibriOS](http://www.kolibrios.org) - MenuetOS fork

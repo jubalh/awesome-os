@@ -98,6 +98,7 @@ The goal is to collect all kinds of different open source OSs so people can stud
 * [Windows 95 in Electron](https://github.com/felixrieseberg/windows95) - Hobby Windows 95 implementation in Electron
 * [Xv6](https://pdos.csail.mit.edu/6.828/2019/xv6.html) - A teaching operating system developed in the summer of 2006 for MIT's operating systems course
 * [ZealOS](https://github.com/Zeal-Operating-System/ZealOS) - The Zeal Operating System is a modernized, professional fork of the 64-bit Temple Operating System, TempleOS.
+* [Zephyr](https://github.com/zephyrproject-rtos/zephyr) - Scalable real-time operating system for resource-constrained and embedded devices.
 * [ackOS](https://github.com/ackOS-project/ackOS) - A simple 64-bit operating system.
 * [aurora_os](https://github.com/Athryx/aurora_os) - Written in Rust.
 * [dahliaOS](https://dahliaos.io)- dahliaOS is a modern, secure, lightweight and responsive operating system, combining the best of GNU/Linux and Fuchsia OS.

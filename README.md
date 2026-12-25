@@ -30,6 +30,7 @@ The goal is to collect all kinds of different open source OSs so people can stud
 * [EwokOS](https://github.com/MisaZhu/ewokos) - A lightweight microkernel OS for ARM, RISC-V and x86 with drivers and filesystems in user space.
 * [ExectOS](https://git.codingworkshop.eu.org/xt-sys/exectos), [GitHub](https://github.com/xt-sys/exectos) - ExectOS is a modern, EFI-enabled, general purpose operating system written from scratch and implementing the XT architecture. It runs on x86 and x86_64 architectures and provides NT drivers compatibility layer.
 * [Fern-Night](https://github.com/CorruptedByCPU/Fern-Night/) - C language operating system (related to [Cyjon](https://github.com/CorruptedByCPU/Cyjon/) project).
+* [Fides OS](https://github.com/pledgeandgrow/fid-os) - Bare-metal x86-64 kernel written in [Fides](https://github.com/pledgeandgrow/fid) and built by its self-hosted compiler, with no C toolchain
 * [Fiwix](https://www.fiwix.org/), [GitHub](https://github.com/mikaku/Fiwix) - A UNIX-like kernel for the i386 architecture.
 * [Fomos](https://github.com/Ruddle/Fomos) - Experimental OS, built with Rust.
 * [FreeRTOS](https://www.freertos.org/), [GitHub](https://github.com/FreeRTOS/FreeRTOS) - IoT operating system for microcontrollers, by Amazon.

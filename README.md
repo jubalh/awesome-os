@@ -127,6 +127,7 @@ The goal is to collect all kinds of different open source OSs so people can stud
 * [tock](https://www.tockos.org/), [GitHub](https://github.com/tock/tock) - A secure embedded operating system for microcontrollers
 * [unox-os](https://github.com/bistcuite/unox-os) - Unox is an educational unix-like operating system
 * [willOS](https://github.com/willdurand/willOS) - A minimal 64 bits kernel (Operating System that cannot "operate" a lot of things)
+* [WindogeOS](https://github.com/NoTheIdiot/WindogeOS) - A simple 64 bit kernel. Written in C.
 
 ### Popular Operating Systems
 * [Darwin XNU](https://github.com/apple-oss-distributions/xnu) - The XNU kernel source code for use in MacOS and iOS
